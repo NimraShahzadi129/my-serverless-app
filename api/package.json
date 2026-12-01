@@ -1,0 +1,10 @@
+
+{
+  "name": "serverless-signup-api",
+  "version": "1.0.0",
+  "description": "Azure Functions Signup API",
+  "main": "signup.js",
+  "dependencies": {
+    "@azure/cosmos": "^4.9.0"
+  }
+}
